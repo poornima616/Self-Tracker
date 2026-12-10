@@ -43,7 +43,7 @@ The following screenshots are captured from the running Self Tracker application
 
 ### Achievements
 
-![Achievements](screenshots/web-ss/achievements.png)
+![Achievements]("C:\Users\POORNIMA\Desktop\self-tracker\screenshots\web-ss\achivements.png")
 
 ### Statistics
 
