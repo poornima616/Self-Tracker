@@ -43,17 +43,12 @@ The following screenshots are captured from the running Self Tracker application
 
 ### Achievements
 
-![Achievements]("C:\Users\POORNIMA\Desktop\self-tracker\screenshots\web-ss\achivements.png")
+![Achievements](screenshots/web-ss/achivements.png)
 
 ### Statistics
 
 ![Statistics](screenshots/web-ss/statistics.png)
 
-## Project Demonstration
-
-Watch the Self Tracker application demonstration:
-
-[**Watch Self Tracker Demo Video**](self-tracker%20website%20demo.mp4)
 
 ## Technology Stack
 
