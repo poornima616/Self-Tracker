@@ -47,7 +47,7 @@ The following screenshots are captured from the running Self Tracker application
 
 ### Statistics
 
-![Statistics](screenshots/web-ss/statistics.png)
+![Statistics](screenshots/web-ss/satistics.png)
 
 
 ## Technology Stack
