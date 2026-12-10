@@ -49,10 +49,10 @@ The following screenshots are captured from the running Self Tracker application
 
 ![Statistics](screenshots/web-ss/satistics.png)
 
-
 ## Technology Stack
 
 ### Frontend
+
 - React.js
 - Vite
 - JavaScript
@@ -64,6 +64,7 @@ The following screenshots are captured from the running Self Tracker application
 - React Hot Toast
 
 ### Backend
+
 - Node.js
 - Express.js
 - MongoDB
@@ -76,6 +77,7 @@ The following screenshots are captured from the running Self Tracker application
 - express-rate-limit
 
 ### Testing
+
 - Node.js built-in test runner
 - Supertest
 - Vitest
@@ -87,30 +89,15 @@ Self Tracker follows a client-server architecture with a React frontend, Express
 
 ### Architecture Overview
 
-```text
-                 USER
-                   |
-                   v
-          REACT FRONTEND
-           (React + Vite)
-                   |
-                   | REST API Requests
-                   v
-          NODE.JS + EXPRESS
-                   |
-          ---------------------
-          |         |         |
-          v         v         v
-      Routes   Middleware  Controllers
-                              |
-                              v
-                         Services
-                              |
-                              v
-                         MONGOOSE
-                              |
-                              v
-                           MONGODB
+```mermaid
+flowchart TD
+    A[User] --> B[React Frontend]
+    B -->|REST API Requests| C[Node.js + Express]
+    C --> D[Routes and Middleware]
+    D --> E[Controllers]
+    E --> F[Services]
+    F --> G[Mongoose]
+    G --> H[(MongoDB)]
 ```
 
 ### Architecture Components
@@ -150,8 +137,7 @@ self-tracker/
 │
 ├── .gitignore
 ├── CODE0-LOG.md
-├── README.md
-└── self-tracker website demo.mp4
+└── README.md
 ```
 
 ## Database Models
@@ -208,15 +194,15 @@ Install the following before running the project:
 - Node.js
 - MongoDB
 - npm
-- Git (for repository management)
+- Git
 
 Start your local MongoDB service before running the backend.
 
 ### 1. Clone the Repository
 
 ```bash
-git clone <YOUR_GITHUB_REPOSITORY_URL>
-cd self-tracker
+git clone https://github.com/poornima616/Self-Tracker.git
+cd Self-Tracker
 ```
 
 ### 2. Configure Environment Variables
@@ -266,6 +252,8 @@ Start the backend and frontend in separate terminals.
 
 ### Backend
 
+From the project root:
+
 ```powershell
 Set-Location .\server
 npm run dev
@@ -276,6 +264,8 @@ The backend API runs at:
 `http://localhost:5000`
 
 ### Frontend
+
+From the project root, open another terminal:
 
 ```powershell
 Set-Location .\client
